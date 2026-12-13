@@ -94,3 +94,5 @@ v3; see [LICENSE](LICENSE). Built with [JUCE](https://juce.com).
 
 Mz106 is an independent project and is not affiliated with Roland. Juno-106 is a trademark of
 Roland Corporation.
+
+An ALG SOFTWARE® project.
